@@ -1,6 +1,7 @@
 streamlit
-joblib
-scikit-learn
 numpy
-machine learning
-NLP
+pandas
+scikit-learn
+joblib
+matplotlib
+seaborn
